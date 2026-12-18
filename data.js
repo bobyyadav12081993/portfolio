@@ -44,6 +44,14 @@ window.PORTFOLIO_DATA = {
       priority: "primary",
       hint: "Career history & direct recruiter messages",
     },
+    {
+      id: "leetcode",
+      label: "LeetCode",
+      handle: "200+ Solved",
+      url: "https://leetcode.com/u/byadav93/",
+      priority: "secondary",
+      hint: "Data Structures & Algorithms practice",
+    },
   ],
 
   metrics: [
