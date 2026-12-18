@@ -22,7 +22,7 @@ window.PORTFOLIO_DATA = {
     emailUser: "byadav.sati",
     emailDomain: "gmail.com",
     // Optional free Web3Forms key (https://web3forms.com - 250 free submissions/mo):
-    web3formsKey: "",
+    web3formsKey: "af89f4f2-15d8-4c6a-b540-842d49840c4f",
     preferredNote:
       "Phone number is kept private to prevent spam calls. Use the protected email copy button, the contact form, or LinkedIn DM to connect directly.",
   },
