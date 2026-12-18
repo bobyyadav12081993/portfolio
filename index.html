@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-xray="false">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Frontend-Heavy Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of a Frontend-Heavy Full Stack Developer — interactive UI craft, resilient APIs, and scalable architecture."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Subtle Engineering Coordinate Grid -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <!-- Top Workbench Bar -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#top" class="brand" aria-label="Home">
+          <span class="brand-mark" id="brand-initials">YN</span>
+          <span class="brand-meta">
+            <span class="brand-name" id="brand-name">Your Name</span>
+            <span class="brand-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="brand-availability">Open to Roles</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#stack">Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="pill-btn xray-toggle"
+            id="xray-toggle"
+            aria-pressed="false"
+            title="Toggle Architecture X-Ray Mode (Inspect Frontend ↔ Backend layers)"
+          >
+            <span class="xray-led" aria-hidden="true"></span>
+            <span>X-Ray</span>
+          </button>
+
+          <button
+            type="button"
+            class="pill-btn cmd-trigger"
+            id="cmd-open-btn"
+            title="Open Command Palette (Ctrl+K)"
+          >
+            <span>Menu</span>
+            <kbd>Ctrl+K</kbd>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Switch Dark / Light theme"
+          >
+            <span id="theme-icon" aria-hidden="true">◐</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO SECTION -->
+      <section class="hero container">
+        <div class="hero-grid">
+          <div class="hero-copy" data-xray-label="COMPONENT: <HeroIdentity />">
+            <div class="eyebrow-row">
+              <span class="eyebrow-pill" id="hero-role">Frontend-Heavy Full Stack Developer</span>
+              <span class="eyebrow-loc" id="hero-location">City, Country</span>
+            </div>
+
+            <h1 class="hero-title">
+              Crafting <span class="accent-gradient">high-precision interfaces</span> backed by solid full-stack systems.
+            </h1>
+
+            <p class="hero-tagline" id="hero-tagline">
+              Loading profile...
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">Explore Architecture &amp; Work</a>
+              <a href="#contact" class="btn btn-secondary">Connect Safely</a>
+              <a
+                href="#"
+                class="btn btn-ghost is-hidden"
+                id="resume-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Resume PDF ↗
+              </a>
+            </div>
+
+            <div class="social-strip" id="social-strip" aria-label="Developer profiles"></div>
+          </div>
+
+          <!-- Interactive Profile / Telemetry Card -->
+          <aside class="hero-card" data-xray-label="STATE: LiveExperience + Telemetry">
+            <div class="avatar-header">
+              <div class="avatar-frame" id="avatar-frame">
+                <span class="avatar-monogram" id="avatar-monogram">YN</span>
+              </div>
+              <div class="avatar-info">
+                <p class="mono-label">SYS.PROFILE</p>
+                <p class="avatar-handle" id="hero-handle">@yourhandle</p>
+                <p class="avatar-badge" id="hero-exp-badge">Calculating experience...</p>
+              </div>
+            </div>
+
+            <div class="metrics-grid" id="metrics-grid"></div>
+
+            <!-- Built-in Mini Interactive Terminal -->
+            <div class="mini-terminal" aria-label="Interactive developer CLI">
+              <div class="terminal-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">portfolio-cli — type "help"</span>
+              </div>
+              <div class="terminal-output" id="terminal-output">
+                <div class="term-line muted">Ready. Try: <code>whoami</code>, <code>stack</code>, <code>exp</code>, <code>xray</code></div>
+              </div>
+              <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+                <span class="term-prompt">$</span>
+                <input
+                  type="text"
+                  id="terminal-input"
+                  placeholder="enter command..."
+                  aria-label="Portfolio terminal command"
+                />
+              </form>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- STACK ARCHITECTURE SECTION -->
+      <section class="section container" id="stack">
+        <div class="section-head">
+          <div>
+            <p class="mono-label">01 / ENGINEERING SPECTRUM</p>
+            <h2>Frontend Depth, Full-Stack Ownership</h2>
+          </div>
+          <p class="section-sub">
+            Toggle <strong>X-Ray</strong> in the top bar to inspect how UI components map to backend contracts and edge delivery.
+          </p>
+        </div>
+
+        <div class="stack-grid" id="stack-grid"></div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section class="section container" id="projects">
+        <div class="section-head">
+          <div>
+            <p class="mono-label">02 / SELECTED WORK &amp; REPOSITORIES</p>
+            <h2>Systems Built to Be Read &amp; Run</h2>
+          </div>
+          <p class="section-sub">
+            Even before a project is deployed publicly, its architecture, code quality, and local setup tell the full engineering story.
+          </p>
+        </div>
+
+        <div class="projects-list" id="projects-list"></div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section class="section container" id="experience">
+        <div class="section-head">
+          <div>
+            <p class="mono-label">03 / TIMELINE (AUTO-UPDATED TO CURRENT MONTH)</p>
+            <h2>Experience &amp; Impact</h2>
+          </div>
+          <div class="exp-summary-pill" id="exp-summary-pill">Total: --</div>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+        <div class="edu-card" id="education-card"></div>
+      </section>
+
+      <!-- ZERO-SPAM CONTACT SECTION -->
+      <section class="section container" id="contact">
+        <div class="contact-shell" data-xray-label="SECURITY: Honeypot + Obfuscated Copy + No Public Phone">
+          <div class="contact-left">
+            <p class="mono-label">04 / CONNECT WITHOUT THE SPAM</p>
+            <h2>Let’s Build Something Fast &amp; Memorable</h2>
+            <p class="contact-note" id="contact-note"></p>
+
+            <div class="contact-methods">
+              <button type="button" class="copy-email-btn" id="copy-email-btn">
+                <span class="copy-label">Copy Protected Email</span>
+                <span class="copy-hint" id="copy-email-hint">Assembled on click (bot-safe)</span>
+              </button>
+
+              <div class="contact-links" id="contact-social-links"></div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <!-- Invisible Honeypot field: bots fill it, humans never see it -->
+            <input
+              type="text"
+              name="botcheck"
+              class="hp-field"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
+
+            <div class="form-row">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" type="text" placeholder="Recruiter / Founder / Engineer" required />
+            </div>
+
+            <div class="form-row">
+              <label for="c-email">Your Email</label>
+              <input id="c-email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-row">
+              <label for="c-message">Message</label>
+              <textarea
+                id="c-message"
+                name="message"
+                rows="4"
+                placeholder="Role details, project idea, or quick hello..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width" id="contact-submit">
+              Send Message
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p id="footer-copy"></p>
+      <p class="mono-label">ZERO-BUILD STATIC • EDGE READY • PRESS CTRL+K</p>
+    </footer>
+
+    <!-- Command Palette Modal -->
+    <div class="cmd-backdrop is-hidden" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="cmd-modal">
+        <div class="cmd-search-row">
+          <span class="mono-label">&gt;_</span>
+          <input
+            type="text"
+            id="cmd-input"
+            placeholder="Jump to section, toggle X-Ray, copy email, open GitHub..."
+            autocomplete="off"
+          />
+          <button type="button" class="cmd-close" id="cmd-close-btn">Esc</button>
+        </div>
+        <ul class="cmd-list" id="cmd-list"></ul>
+      </div>
+    </div>
+
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
